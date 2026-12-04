@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Geocoder",
+  "description": "Precision city geocoding, coordinate plotting, and live atmospheric telemetry powered by the Open-Meteo Geocoding and Forecast APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
